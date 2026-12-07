@@ -1,6 +1,6 @@
 # Publication plan — sticky-moe / edge-MoE bandwidth-wall paper
 
-**Author:** Shriniwas Ramesh Suram · ORCID 0009-0009-0452-9407 · University of Cumberlands
+**Author:** Shriniwas Ramesh Suram · ORCID 0009-0009-0452-9407 · University of the Cumberlands
 **Paper:** *Cacheable by Design? Training MoE Routers for Locality Against the Edge Memory-Bandwidth Wall — A Pre-Registered Negative Result.*
 
 ---
